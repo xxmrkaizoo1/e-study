@@ -1,0 +1,8 @@
+vendor/
+mail_config.php
+storage/*.log
+uploads/files/*
+!uploads/files/.htaccess
+uploads/[0-9]*
+uploads/admin/[0-9]*
+uploads/posts/[0-9]*

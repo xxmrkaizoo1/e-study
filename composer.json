@@ -1,0 +1,14 @@
+{
+    "name": "xxmrkaizoo/estudy",
+    "description": "E-Belajar study platform",
+    "type": "project",
+    "authors": [
+        {
+            "name": "xxmrkaizoo1",
+            "email": "firasumairisgood@gmail.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^6.9"
+    }
+}
